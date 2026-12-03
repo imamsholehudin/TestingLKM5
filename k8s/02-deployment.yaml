@@ -25,9 +25,9 @@ spec:
         runAsUser: 10001
       containers:
         - name: aq-service
-          # Ganti OWNER dengan akun/organisasi GitHub kelompok.
-          # Jalur tanpa registry (k3d image import): pakai image: aq-service:0.1.0
-          image: aq-service:0.1.0
+          # Ganti OWNER (huruf kecil) dan tag dengan hasil CI terakhir, misalnya sha-1a2b3c4.
+          # Mengubah baris ini lalu commit = merilis versi baru (GitOps).
+          image: ghcr.io/imamsholehudin/aq-service:sha-0000000
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8000
